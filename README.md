@@ -1,6 +1,6 @@
-<img align="right" width="200" height="200" src="https://files.catbox.moe/0tczpx.png">
+<img align="right" width="400" height="400" src="https://files.catbox.moe/0tczpx.png">
 
 text
 text 
 
-<br clear="left"/>
+<br clear="right"/>
