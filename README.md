@@ -1,5 +1,5 @@
 <table width=“XXX” height=“200” align=center><tr><td>
-@throam title lalalalalalaaaa lalalala
+@throam
 </p>
   <tr>
     <td> 
