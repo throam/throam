@@ -8,8 +8,8 @@
   DANY
 <sub> or⠀Urie⠀⠀⠀he / him only
 ⠀⠀⠀<a href="https://rentry.co/bren">about me</a><br> 
-⠀⠀⠀sign⠀my <a href="https://afycso.atabook.org/">atabook</a> :-3⠀⠀MATCH <a href="https://rentry.co/rydon">1</a> & <a href="https://rentry.co/yudany">2</a><br>
-⠀⠀ ⠀⠀C+H & INTERACT FREELY ALWAYS<br>
+⠀⠀⠀sign⠀my <a href="https://afycso.atabook.org/">atabook</a> :-3⠀⠀⠀⠀⠀⠀⠀⠀MATCH <a href="https://rentry.co/rydon">1</a> & <a href="https://rentry.co/yudany">2</a><br>
+⠀⠀ ⠀⠀⠀⠀⠀C+H & INTERACT FREELY ALWAYS<br>
 <p></p>
 
 
