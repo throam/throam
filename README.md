@@ -1,3 +1,5 @@
+<table width=“XXX” height=“200” align=center><tr><td>
+
 <p align="center">dany or urie　he/him strict　esp/eng<br>
 sign <a href="https://afycso.atabook.org/">atabook</a> >w<　c+h & int freely<br>
 main <a href="https://rentry.co/bren">rentry</a> + match <a href="https://rentry.co/rydon">1</a> & <a href="https://rentry.co/yudany">2</a>　 ♡♡
@@ -5,3 +7,5 @@ main <a href="https://rentry.co/bren">rentry</a> + match <a href="https://rentry
 <p align="center">
   <img src="https://files.catbox.moe/4uvo2x.jpg" width="250" alt="cute baby vrisrezi">
 </p>
+
+</td></tr></table>
