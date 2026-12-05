@@ -5,7 +5,7 @@ sign <a href="https://afycso.atabook.org/">atabook</a> >w<　c+h & int freely<br
 main <a href="https://rentry.co/bren">rentry</a> + match <a href="https://rentry.co/rydon">1</a> & <a href="https://rentry.co/yudany">2</a>　 ♡♡
 
 <p align="center">
-  <img src="https://files.catbox.moe/4uvo2x.jpg" width="250" alt="cute baby vrisrezi">
+  <img src="https://files.catbox.moe/yj2xdp.jpg" width="250" alt="cute baby vrisrezi">
 </p>
 
 </td></tr></table>
