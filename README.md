@@ -1,3 +1,8 @@
+<p align="center">
+  hi <img src="https://komarev.com/ghpvc/?username=throam&label=profile+views&align=center&color=000000&style=plastic" alt="views" align="absmiddle" />
+</p>
+
+
 <table width=“XXX” height=“200” align=center><tr><td>
 
 <p align="center">dany or urie　he/him strict　esp/eng<br>
@@ -9,3 +14,4 @@ main <a href="https://rentry.co/bren">rentry</a> + match <a href="https://rentry
 </p>
 
 </td></tr></table>
+<p align="center"><sub>might look better in a computer with light mode</sub></p>
