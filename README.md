@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=throam&label=profile+views&align=center&color=ffffff&style=plastic" alt="views" align="absmiddle" />
+GMT / UTC +0  <img src="https://komarev.com/ghpvc/?username=throam&label=♡&align=center&color=ffffff&style=plastic" alt="views" align="absmiddle" />
 </p>
 
 <table width=“XXX” height=“200” align=center><tr><td>
